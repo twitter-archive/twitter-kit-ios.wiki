@@ -1,6 +1,3 @@
-Compose Tweets
-==============
-
 The `TWTRComposer` class presents a view to the user to compose Tweets. It provides methods to optionally configure the contents of the Tweet composition prior to presenting it. There is also an option of `TWTRComposerViewController` which replaces App Card composer and supports video uploading, along with
 `delegate` property to be notified of life-cycle changes. However, `TWTRComposerViewController` requires that developers handle the login process themselves if there are no logged in sessions.
 
