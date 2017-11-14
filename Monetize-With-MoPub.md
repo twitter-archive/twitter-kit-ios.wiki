@@ -1,6 +1,3 @@
-Monetize with MoPub
-===================
-
 Twitter Kit provides easy integration with the [MoPub SDK
 v4.6.0+](https://dev.twitter.com/mopub/overview), which makes it easy to
 monetize your app with native ads in
