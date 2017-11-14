@@ -7,7 +7,7 @@
 # Guides
 [Log In With Twitter](https://github.com/twitter/twitter-kit-ios/wiki/Log-In-With-Twitter)
 
-[Show Tweets]()
+[Show Tweets](https://github.com/twitter/twitter-kit-ios/wiki/Show-Tweets)
 
 [Show Timelines]()
 
