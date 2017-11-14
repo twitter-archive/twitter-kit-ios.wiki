@@ -18,3 +18,15 @@
 [Monetize with MoPub](https://github.com/twitter/twitter-kit-ios/wiki/Monetize-With-MoPub)
 
 [Access Twitter's REST API](https://github.com/twitter/twitter-kit-ios/wiki/Access-Twitter's-REST-API)
+
+# Useful References
+
+[Notifications]()
+
+[Upgrading]()
+
+[Changelog]()
+
+[Migrating from iOS Social Framework]()
+
+[Appledocs](https://dev.twitter.com/twitterkit/ios/appledocs/index)
