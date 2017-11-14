@@ -1,4 +1,4 @@
-# Quick Start
+# Setup
 
 [Home](https://github.com/twitter/twitter-kit-ios/wiki)
 
