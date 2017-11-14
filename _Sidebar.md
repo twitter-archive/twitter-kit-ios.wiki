@@ -21,11 +21,11 @@
 
 # Useful References
 
-[Notifications]()
+[Notifications](https://github.com/twitter/twitter-kit-ios/wiki/Notifications)
 
-[Upgrading]()
+[Upgrading](https://github.com/twitter/twitter-kit-ios/wiki/Upgrading)
 
-[Changelog]()
+[Changelog](https://github.com/twitter/twitter-kit-ios/wiki/Changelog)
 
 [Migrating from iOS Social Framework]()
 
