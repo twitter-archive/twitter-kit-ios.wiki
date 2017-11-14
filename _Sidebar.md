@@ -27,6 +27,6 @@
 
 [Changelog](https://github.com/twitter/twitter-kit-ios/wiki/Changelog)
 
-[Migrating from iOS Social Framework]()
+[Migrating from iOS Social Framework](https://github.com/twitter/twitter-kit-ios/wiki/Migrating-from-iOS-Social-Framework)
 
 [Appledocs](https://dev.twitter.com/twitterkit/ios/appledocs/index)
