@@ -23,12 +23,9 @@ To add call back URL:
     field (eg. "<http://placeholder.com>").
 4.  Click update settings.
 
-<div class="admonition note">
 
-Although the callback URL will not be requested by Twitter Kit in your
-app, it **must** be set to a valid URL for the app to work with the SDK.
-
-</div>
+<Although the callback URL will not be requested by Twitter Kit in your
+app, it **must** be set to a valid URL for the app to work with the SDK.>
 
 ![](_static/app-keys.png)
 
