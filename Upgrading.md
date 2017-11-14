@@ -11,7 +11,7 @@ managed. Please refer to [Upgrading from Fabric](https://dev.twitter.com/twitter
 Twitter Kit 3.0 includes a number of new, changed, and removed methods
 that must be taken into consideration when upgrading from 2.x. The
 sections below outline these changes. A full list of changes can be
-viewed in the changelog &lt;./changelog&gt;.
+viewed in the [changelog](https://github.com/twitter/twitter-kit-ios/wiki/Changelog).
 
 ### Twitter Kit Initialization
 
@@ -94,7 +94,7 @@ iOS versions less than 8.0.
 Twitter Kit 2.0 includes a number of new and deprecated methods that
 must be taken into consideration when upgrading from 1.x. The sections
 below outlines these changes. A full list of changes can be viewed in
-the [changelog]().
+the [changelog](https://github.com/twitter/twitter-kit-ios/wiki/Changelog).
 
 ### Requesting user email
 
