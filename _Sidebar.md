@@ -11,5 +11,5 @@
 
 [Show Timelines](https://github.com/twitter/twitter-kit-ios/wiki/Showing-Timelines)
 
-[Compose Tweets]()
+[Compose Tweets](https://github.com/twitter/twitter-kit-ios/wiki/Compose-Tweets)
 
