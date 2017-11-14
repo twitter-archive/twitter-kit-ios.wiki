@@ -1,6 +1,3 @@
-Access Twitter's REST API
-=========================
-
 The REST API can be used to make authenticated Twitter API requests.
 Though it can be accessed manually, we recommend using the convenience
 methods whenever possible.
