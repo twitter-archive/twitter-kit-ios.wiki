@@ -26,7 +26,7 @@ To add call back URL:
 Install Twitter Kit Using CocoaPods
 -----------------------------------
 
-To add Twitter Kit to your app, simply add the `TwitterKit`{.sourceCode}
+To add Twitter Kit to your app, simply add the `TwitterKit`
 pod to your Podfile:
 
 ```
@@ -42,6 +42,27 @@ version.
 
 If you don't have have CocoaPods set up for your app, you can run
 `pod init` from the root of your project directory.
+
+### Install using Carthage
+
+To install TwitterKit for iOS using Carthage, add the following lines to your Cartfile. For more information about how to set up Carthage and your Cartfile, see [here](https://github.com/Carthage/Carthage).
+
+```
+binary "https://ton.twimg.com/syndication/twitterkit/ios/TwitterKit.json"
+binary "https://ton.twimg.com/syndication/twitterkit/ios/TwitterCore.json"
+```
+
+
+After running `carthage update`, add `TwitterKit.framework` and `TwitterShareExtensionUI.framework` to the Linked Frameworks and Binaries section under General of your App target. In addition to that, make sure that when you are adding the copy-frameworks run script for Carthage that you add the following input paths: 
+
+```
+$(SRCROOT)/Carthage/Build/iOS/TwitterCore.framework
+$(SRCROOT)/Carthage/Build/iOS/TwitterKit.framework
+$(SRCROOT)/Carthage/Build/iOS/TwitterShareExtensionUI.framework
+
+```
+
+Make sure that the run script phase is after your Link Binaries with Libraries phase to prevent issues with properly archiving your iOS application.
 
 Install Twitter Kit Manually
 ----------------------------
