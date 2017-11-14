@@ -24,19 +24,8 @@ To add call back URL:
 4.  Click update settings.
 
 
-<Although the callback URL will not be requested by Twitter Kit in your
-app, it **must** be set to a valid URL for the app to work with the SDK.>
+**NOTE:** Although the callback URL will not be requested by Twitter Kit in your app, it **must** be set to a valid URL for the app to work with the SDK.
 
-![](_static/app-keys.png)
-
-> width
->
-> :   320px
->
-> alt
->
-> :   Getting app keys
->
 Install Twitter Kit Using CocoaPods
 -----------------------------------
 
