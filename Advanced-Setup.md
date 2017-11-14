@@ -1,6 +1,3 @@
-Advanced Setup
-==============
-
 Use OAuth Echo
 --------------
 
