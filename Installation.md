@@ -43,7 +43,8 @@ version.
 If you don't have have CocoaPods set up for your app, you can run
 `pod init` from the root of your project directory.
 
-### Install using Carthage
+Install Twitter Kit Using Carthage
+----------------------------------
 
 To install TwitterKit for iOS using Carthage, add the following lines to your Cartfile. For more information about how to set up Carthage and your Cartfile, see [here](https://github.com/Carthage/Carthage).
 
