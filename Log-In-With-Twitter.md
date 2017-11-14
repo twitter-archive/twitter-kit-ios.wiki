@@ -352,4 +352,3 @@ may become particularly useful when using the
 `TWTRTweetView` so that users will not have to go through
 the login flow again when attempting to favorite Tweets.
 
-<http://dev.twitter.com/twitterkit/ios/appledocs/Twitter/Classes/Twitter.html#//api/name/logInWithExistingAuthToken:authTokenSecret:completion>:
