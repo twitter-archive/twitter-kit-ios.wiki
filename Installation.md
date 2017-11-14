@@ -1,6 +1,3 @@
-Getting Started
-===============
-
 Obtain Application Key & Secret
 -------------------------------
 
