@@ -1,6 +1,3 @@
-Show Tweets
-===========
-
 Twitter Kit provides the necessary authentication, REST API access, and
 `TWTRTweetView` to show both individual and timeline Tweets
 in your app.
