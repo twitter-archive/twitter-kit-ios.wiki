@@ -9,7 +9,7 @@
 
 [Show Tweets](https://github.com/twitter/twitter-kit-ios/wiki/Show-Tweets)
 
-[Show Timelines]()
+[Show Timelines](https://github.com/twitter/twitter-kit-ios/wiki/Showing-Timelines)
 
 [Compose Tweets]()
 
