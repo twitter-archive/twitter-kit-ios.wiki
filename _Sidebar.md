@@ -1,11 +1,11 @@
 # Quick Start
 
-[Installation]()
+[Installation](https://github.com/twitter/twitter-kit-ios/wiki/Installation)
 
-[Advanced Setup]()
+[Advanced Setup](https://github.com/twitter/twitter-kit-ios/wiki/Advanced-Setup)
 
 # Guides
-[Log In With Twitter]()
+[Log In With Twitter](https://github.com/twitter/twitter-kit-ios/wiki/Log-In-With-Twitter)
 
 [Show Tweets]()
 
