@@ -9,10 +9,10 @@ in your app.
 
 When showing Tweets you can configure:
 
-*The style (dark or light)
-*Colors (text, links, background)
-*Action Buttons
-*The delegate (`TWTRTweetViewDelegate`) to be notified of user interaction with the Tweet
+- The style (dark or light)
+- Colors (text, links, background)
+- Action Buttons
+- The delegate (`TWTRTweetViewDelegate`) to be notified of user interaction with the Tweet
 
 **NOTE:** Tweets can be rendered using user authentication or
 guest authentication.
