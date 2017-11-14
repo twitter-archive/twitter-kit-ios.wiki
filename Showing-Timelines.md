@@ -1,5 +1,3 @@
-# Showing Timelines
-
 Twitter Kit allows you to create Search, User, Collection, and List Timelines in your app. You just need to provide the appropriate values for each type of data source, and the Timeline will handle making the proper API requests, recycling `UITableViewCell` s, and loading new Tweets as the user scrolls.
 
 The list of supported parameters for each timeline can be found in their respective designated headers. Note that the data source parameters are immutable once set.
