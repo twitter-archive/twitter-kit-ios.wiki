@@ -143,9 +143,9 @@ Next Steps
 Once Twitter Kit has been installed, see the following sections for
 further examples:
 
--   log-in-with-twitter
--   compose-tweets
--   show-tweets
--   show-timelines
--   monetize-with-mopub
--   access-rest-api
+-   [Log in With Twitter](https://github.com/twitter/twitter-kit-ios/wiki/Log-In-With-Twitter)
+-   [Compose Tweets](https://github.com/twitter/twitter-kit-ios/wiki/Compose-Tweets)
+-   [Show Tweets](https://github.com/twitter/twitter-kit-ios/wiki/Show-Tweets)
+-   [Showing Timelines](https://github.com/twitter/twitter-kit-ios/wiki/Showing-Timelines)
+-   [Monetize with MoPub](https://github.com/twitter/twitter-kit-ios/wiki/Monetize-With-MoPub)
+-   [Access Twitter's REST API](https://github.com/twitter/twitter-kit-ios/wiki/Access-Twitter's-REST-API)
