@@ -1,6 +1,3 @@
-Log In with Twitter
-===================
-
 The Log In with Twitter feature enables app users to authenticate with
 Twitter.
 
