@@ -16,3 +16,5 @@
 [Compose Tweets](https://github.com/twitter/twitter-kit-ios/wiki/Compose-Tweets)
 
 [Monetize with MoPub](https://github.com/twitter/twitter-kit-ios/wiki/Monetize-With-MoPub)
+
+[Access Twitter's REST API](https://github.com/twitter/twitter-kit-ios/wiki/Access-Twitter's-REST-API)
