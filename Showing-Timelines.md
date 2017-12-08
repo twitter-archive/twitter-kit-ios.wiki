@@ -75,7 +75,7 @@ dataSource.resultType = "popular"
 List
 ----
 
-A list on Twitter is a collection of users whose Tweets are combined into a single Timeline. This is often used to organize a source of content on a given topic such as [US Senators (https://twitter.com/SUModelCongress/lists/senate) or [Bay Area Sports Players (https://twitter.com/MichelleRZell/lists/bay-area-sports).
+A list on Twitter is a collection of users whose Tweets are combined into a single Timeline. This is often used to organize a source of content on a given topic such as [US Senators](https://twitter.com/SUModelCongress/lists/senate) or [Bay Area Sports Players](https://twitter.com/MichelleRZell/lists/bay-area-sports).
 
 To create a list data source, you just require the `username` of the user who created the list, and the list `slug` or title.
 
