@@ -142,13 +142,13 @@ func imagePickerController(_ picker: UIImagePickerController, didFinishPickingMe
 Tweets with video currently have several limitations. Video files must
 meet all of the following criteria:
 
-*Duration should be between 0.5 seconds and 30 seconds
-*File size should not exceed 5 mb
-*Dimensions should be between 32x32 and 1280x1024
-*Aspect ratio should be between 1:3 and 3:1
-*Frame rate should be 40fps or less
-*Video must comply with [REST API Video Recommendation](https://developer.twitter.com/en/docs/api-reference-index#videorecs).
-*The `videoURL` parameter is required to have format of `assets-library`. Use key `UIImagePickerControllerMediaURL` from the `didFinishPickingMediaWithInfo:` info parameter.
+* Duration should be between 0.5 seconds and 30 seconds
+* File size should not exceed 5 mb
+* Dimensions should be between 32x32 and 1280x1024
+* Aspect ratio should be between 1:3 and 3:1
+* Frame rate should be 40fps or less
+* Video must comply with [REST API Video Recommendation](https://developer.twitter.com/en/docs/api-reference-index#videorecs).
+* The `videoURL` parameter is required to have format of `assets-library`. Use key `UIImagePickerControllerMediaURL` from the `didFinishPickingMediaWithInfo:` info parameter.
 
 ### Composer Delegate
 
