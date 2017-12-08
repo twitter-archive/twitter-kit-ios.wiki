@@ -37,8 +37,9 @@ TwitterKit
 -   Removed CFBundleExecutable key from
     TwitterShareExtensionUIResources.bundle/Info.plist
 
-3.0.4: July 27, 2017 -------------------\* Update iOS composer with
-transparent background
+### 3.0.4: July 27, 2017
+
+-   Update iOS composer with transparent background
 
 ### 3.0.3: June 2, 2017
 
