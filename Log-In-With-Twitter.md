@@ -167,17 +167,17 @@ Guest Authentication
 Internally, Twitter Kit calls a number of endpoints, notably:
 
 -   [GET
-    lists/statuses](https://dev.twitter.com/rest/reference/get/lists/statuses)
+    lists/statuses](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-statuses)
 -   [GET
-    search/tweets](https://dev.twitter.com/rest/reference/get/search/tweets)
+    search/tweets](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets)
 -   [GET
-    statuses/user\_timeline](https://dev.twitter.com/rest/reference/get/statuses/user_timeline)
+    statuses/user\_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline)
 -   [GET
-    statuses/show/:id](https://dev.twitter.com/rest/reference/get/statuses/show/%3Aid)
+    statuses/show/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id)
 -   [GET
-    statuses/lookup](https://dev.twitter.com/rest/reference/get/statuses/lookup)
+    statuses/lookup](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-lookup)
 -   [GET
-    collections/entries](https://dev.twitter.com/rest/reference/get/collections/entries)
+    collections/entries](https://developer.twitter.com/en/docs/tweets/curate-a-collection/api-reference/get-collections-entries)
 
 These endpoints are rate limited to 180 requests per 15 minutes under
 guest authentication, the exception being GET collection/entries which
