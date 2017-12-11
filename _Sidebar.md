@@ -29,4 +29,4 @@
 
 [Migrating from iOS Social Framework](https://github.com/twitter/twitter-kit-ios/wiki/Migrating-from-iOS-Social-Framework)
 
-[Appledocs](https://dev.twitter.com/twitterkit/ios/appledocs/index)
+[Appledocs](https://twitter.github.io/twitter-kit-ios/index.html)
