@@ -96,6 +96,8 @@ tweetView.showActionButtons = true
 self.addSubview(tweetView)
 ```
 
+![TWTRTweetView Demo](https://twitter.github.io/twitter-kit-ios/images/TweetViewDemo.gif)
+
 Configure Tweet View Colors & Themes
 ------------------------------------
 
