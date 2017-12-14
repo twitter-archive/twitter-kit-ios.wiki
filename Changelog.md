@@ -1,5 +1,11 @@
 TwitterKit
 ----------
+### 3.3.0 December 14, 2017
+- TwitterKit is now open source!
+- TwitterKit is now supported as a dynamic framework
+
+### 3.2.2 November 28, 2017
+-  Fixed various security issues
 
 ### 3.2.1 October 18, 2017
 
