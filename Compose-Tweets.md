@@ -79,13 +79,13 @@ if ([[Twitter sharedInstance].sessionStore hasLoggedInUsers]) {
 ``` 
 // Swift
 
-if (Twitter.sharedInstance().sessionStore.hasLoggedInUsers()) {
+if (TWTRTwitter.sharedInstance().sessionStore.hasLoggedInUsers()) {
     // App must have at least one logged-in user to compose a Tweet
     let composer = TWTRComposerViewController.emptyComposer()
     present(composer, animated: true, completion: nil)
 } else {
     // Log in, and then check again
-    Twitter.sharedInstance().logIn { session, error in
+    TWTRTwitter.sharedInstance().logIn { session, error in
         if session != nil { // Log in succeeded
             let composer = TWTRComposerViewController.emptyComposer()
             self.present(composer, animated: true, completion: nil)
