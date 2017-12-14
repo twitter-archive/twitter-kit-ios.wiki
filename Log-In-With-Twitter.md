@@ -91,7 +91,7 @@ To handle the log in redirect back to your app, you must implement the
 ``` 
 // Swift
 func application(_ app: UIApplication, open url: URL, options: [UIApplicationOpenURLOptionsKey : Any] = [:]) -> Bool {
-   return Twitter.sharedInstance().application(app, open: url, options: options)
+   return TWTRTwitter.sharedInstance().application(app, open: url, options: options)
 }
 ```
 
@@ -111,7 +111,7 @@ Log In Method
 
 ```
 // Swift
-Twitter.sharedInstance().logIn(completion: { (session, error) in
+TWTRTwitter.sharedInstance().logIn(completion: { (session, error) in
     if (session != nil) {
         print("signed in as \(session.userName)");
     } else {
@@ -229,7 +229,7 @@ method:
 
 ```
 // Swift
-Twitter.sharedInstance().sessionStore.fetchGuestSession { (guestSession, error) in
+TWTRTwitter.sharedInstance().sessionStore.fetchGuestSession { (guestSession, error) in
     if (guestSession != nil) {
       // make API calls that do not require user auth
     } else {
@@ -262,7 +262,7 @@ TWTRSessionStore *store = [[Twitter sharedInstance] sessionStore];
 
 ```
 // Swift
-let store = Twitter.sharedInstance().sessionStore
+let store = TWTRTwitter.sharedInstance().sessionStore
 ```
 
 Once you have the session store you can retrieve the last saved session,
@@ -279,7 +279,7 @@ TWTRSession *specificSession = [store sessionForUserID:@"123"];
 
 ```
 // Swift
-let store = Twitter.sharedInstance().sessionStore
+let store = TWTRTwitter.sharedInstance().sessionStore
 
 let lastSession = store.session()
 let sessions = store.existingUserSessions()
@@ -306,7 +306,7 @@ allowing developers to know which user has logged in.
 
 ```
 //Swift
-Twitter.sharedInstance().logIn {(session, error) in
+TWTRTwitter.sharedInstance().logIn {(session, error) in
   if let s = session {
     print("logged in user with id \(session.userID)")
   } else {
@@ -330,7 +330,7 @@ NSString *userID = store.session.userID;
 
 ```
 // Swift
-let store = Twitter.sharedInstance().sessionStore
+let store = TWTRTwitter.sharedInstance().sessionStore
 
 if let userID = store.session()?.userID {
   store.logOutUserID(userID)
