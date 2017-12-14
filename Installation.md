@@ -4,7 +4,7 @@ Obtain Application Key & Secret
 Twitter requires that all API requests be authenticated with tokens that
 can be traced back to an individual Twitter App. If you already have
 keys for a Twitter app you can pass them directly to the
-`Twitter.sharedInstance().start()` method.
+`TWTRTwitter.sharedInstance().start()` method.
 
 To create a new Twitter app or use existing Twitter app, visit [Twitter
 apps dashboard](https://apps.twitter.com/) and copy the keys from the
@@ -100,7 +100,7 @@ key and secret (paste your own key and secret).
 ```
 // Swift
 func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
-    Twitter.sharedInstance().start(withConsumerKey:"hTpkPVU4pThkM0", consumerSecret:"ovEqziMzLpUOF163Qg2mj")
+    TWTRTwitter.sharedInstance().start(withConsumerKey:"hTpkPVU4pThkM0", consumerSecret:"ovEqziMzLpUOF163Qg2mj")
 
     return true
 }
