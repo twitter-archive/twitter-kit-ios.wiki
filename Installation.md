@@ -82,7 +82,7 @@ Initialize Twitter Kit
 ----------------------
 
 Make sure to import the framework header:
-`#import <TwitterKit/TwitterKit.h>`
+`#import <TwitterKit/TWTRKit.h>`
 
 If using Swift you will need to add it to your [Objective-C bridging
 header](https://developer.apple.com/library/content/documentation/Swift/Conceptual/BuildingCocoaApps/MixandMatch.html)
