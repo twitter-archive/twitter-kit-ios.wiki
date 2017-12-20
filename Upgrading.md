@@ -19,7 +19,7 @@ If you had previously been calling
 `[Fabric with:@[[Twitter class]]]` or
 `Fabric.with([Twitter.self])` in your app delegate, you
 will need to call
-`Twitter.sharedInstance().start(consumerKey:consumerSecret:)`
+`TWTRTwitter.sharedInstance().start(consumerKey:consumerSecret:)`
 instead. You will pass along the `consumerKey` and
 `consumerSecret` for your Twitter app. See
 Installation &lt;./installation&gt; for more information.
