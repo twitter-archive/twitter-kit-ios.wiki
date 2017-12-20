@@ -57,7 +57,7 @@ credentials from those external applications:
 
 ``` 
 func application(_ app: UIApplication, open url: URL, options: [UIApplicationOpenURLOptionsKey : Any] = [:]) -> Bool {
-  if Twitter.sharedInstance().application(app, open: url, options: options) {
+  if TWTRTwitter.sharedInstance().application(app, open: url, options: options) {
     return true
   }
   // Your other open URL handlers follow […]
@@ -105,7 +105,7 @@ account.requestAccessToAccounts(with: accountType, options: nil, completion: {(s
 With Twitter Kit:
 
 ``` 
-Twitter.sharedInstance().logIn(completion: { (session, error) in
+TWTRTwitter.sharedInstance().logIn(completion: { (session, error) in
   if let sess = session {
     print("signed in as \(sess.userName)");
   } else {
@@ -118,10 +118,10 @@ Twitter.sharedInstance().logIn(completion: { (session, error) in
 
 When a user authorizes your app to use their account, Twitter Kit will
 save the session for you. After the first log in you can use
-`Twitter.sharedInstance().sessionStore.session()` to get
+`TWTRTwitter.sharedInstance().sessionStore.session()` to get
 the current authorized session rather than triggering a new log-in flow.
 
-`Twitter.sharedInstance().sessionStore.hasLoggedInUsers()`
+`TWTRTwitter.sharedInstance().sessionStore.hasLoggedInUsers()`
 lets you test if there are any sessions in your app.
 
 See [log in with Twitter](log-in-with-twitter) for more information.
@@ -206,7 +206,7 @@ account.requestAccessToAccounts(with: accountType, options: nil, completion: {(s
 With Twitter Kit, you perform the same call like this:
 
 ``` 
-if let twitterAccountId = Twitter.sharedInstance().sessionStore.session()?.userID {
+if let twitterAccountId = TWTRTwitter.sharedInstance().sessionStore.session()?.userID {
   let client = TWTRAPIClient(userID: twitterAccountId)
   let statusesShowEndpoint = "https://api.twitter.com/1.1/statuses/show.json"
   let params = ["id": "20"]
