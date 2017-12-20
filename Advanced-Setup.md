@@ -33,8 +33,8 @@ TWTROAuthSigning *headerSigner = [[TWTROAuthSigning alloc] initWithAuthConfig:[T
 ```
 // Swift
 // Instantiates TWTROAuthSigning
-if let session = Twitter.sharedInstance().sessionStore.session() as? TWTRSession {
-  let headerSigner = TWTROAuthSigning(authConfig: Twitter.sharedInstance().authConfig, authSession: session)
+if let session = TWTRTwitter.sharedInstance().sessionStore.session() as? TWTRSession {
+  let headerSigner = TWTROAuthSigning(authConfig: TWTRTwitter.sharedInstance().authConfig, authSession: session)
   // Get header parameters for request
 }
 ```
