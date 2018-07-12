@@ -56,12 +56,18 @@ TWTRAPIClient *client = [[TWTRAPIClient alloc] init];
 
 ``` 
 // Swift
+
+var tweetView = TWTRTweetView?
 let client = TWTRAPIClient()
-client.loadTweet(withID: "20") { (tweet, error) in
-  if let t = tweet {
-    self.tweetView.configure(with: t)
+client.loadTweet(withID: "20") { [weak self] (tweet, error) in
+  if let t = tweet 
+    if let tweetView = self?.tweetView {
+      tweetView.configure(with: t)
+    } else {
+      self?.tweetView = TWTRTweetView(tweet: t, style: TWTRTweetViewStyle.regular) 
+    }
   } else {
-    print("Failed to load Tweet: \(error.localizedDescription)")
+      print("Failed to load Tweet: \(error.localizedDescription)")
   }
 }
 ```
