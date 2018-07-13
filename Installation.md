@@ -43,6 +43,8 @@ version.
 If you don't have have CocoaPods set up for your app, you can run
 `pod init` from the root of your project directory.
 
+Note: From v3.4.0 and higher, please make sure to remove all references to `TwitterShareExtensionUI in your project settings if they are not already removed by Cocoapods. You may notice a `TwitterShareExtensionUI` resource bundle file in the "Build Phases" section of your project section, please remove this.
+
 Install Twitter Kit Using Carthage
 ----------------------------------
 
