@@ -54,12 +54,14 @@ binary "https://ton.twimg.com/syndication/twitterkit/ios/TwitterCore.json"
 ```
 
 
-After running `carthage update`, add `TwitterKit.framework` and `TwitterShareExtensionUI.framework` to the Linked Frameworks and Binaries section under General of your App target. In addition to that, make sure that when you are adding the copy-frameworks run script for Carthage that you add the following input paths: 
+After running `carthage update`, make sure the following is set up in your project settings:
+- Add `TwitterKit.framework` to the "Linked Frameworks and Binaries" section under "General" of your App target. (Note: You might run into issues if `TwitterCore.framework` is also placed here). 
+- Make sure `TwitterKit.framework` is under the "Link Binary With Libraries" under "Builds Phases". (Note: Again, you might run into issues if `TwitterCore.framework` is also placed here).
+- Make sure that when you are adding the copy-frameworks run script for Carthage that you add the following input paths: 
 
 ```
 $(SRCROOT)/Carthage/Build/iOS/TwitterCore.framework
 $(SRCROOT)/Carthage/Build/iOS/TwitterKit.framework
-$(SRCROOT)/Carthage/Build/iOS/TwitterShareExtensionUI.framework
 
 ```
 
