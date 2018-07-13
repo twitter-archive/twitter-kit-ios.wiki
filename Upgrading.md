@@ -1,7 +1,7 @@
 Upgrading to TwitterKit 3.4.0
 -----------------------------
 
-**NOTE:** From v3.4.0 and higher, please make sure to remove all references to `TwitterShareExtensionUI in your project settings if they are not already removed by Cocoapods. You may notice a `TwitterShareExtensionUI` resource bundle file in the "Build Phases" section of your project section, please remove this.
+**NOTE:** From v3.4.0 and higher, please make sure to remove all references to `TwitterShareExtensionUI` in your project settings if they are not already removed by Cocoapods. You may notice a `TwitterShareExtensionUI` resource bundle file in the "Build Phases" section of your project section, please remove this.
 
 Upgrading to Twitter Kit 3.0
 ----------------------------
