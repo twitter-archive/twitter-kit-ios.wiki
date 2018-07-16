@@ -73,7 +73,7 @@ Install Twitter Kit Manually
 ----------------------------
 
 1.  Download and unzip [Twitter
-    Kit](https://ton.twimg.com/syndication/twitterkit/ios/3.3.0/Twitter-Kit-iOS.zip).
+    Kit](https://ton.twimg.com/syndication/twitterkit/ios/3.4.0/Twitter-Kit-iOS.zip).
 2.  Drag contents to the root of your project in Xcode
 3.  Add TwitterKit to "Embedded Binaries" in your Xcode project settings
 4.  Add TwitterKit and TwitterCore to "Linked Frameworks and Libraries"
