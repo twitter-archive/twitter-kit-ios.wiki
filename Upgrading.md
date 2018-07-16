@@ -1,7 +1,7 @@
 Upgrading to TwitterKit 3.4.0
 -----------------------------
 
-**NOTE:** From v3.4.0 and higher, please make sure to remove all references to `TwitterShareExtensionUI` in your project settings if they are not already removed by Cocoapods. You may notice a `TwitterShareExtensionUI` resource bundle file in the "Build Phases" section of your project section, please remove this.
+**NOTE:** From v3.4.0 and higher, please make sure to **remove all references to `TwitterShareExtensionUI`** in your project settings if they are not already removed by CocoaPods. You may notice a `TwitterShareExtensionUI` resource bundle file in the "Build Phases" section of your project section, please remove this.
 
 Upgrading to Twitter Kit 3.0
 ----------------------------
@@ -20,14 +20,9 @@ viewed in the [changelog](https://github.com/twitter/twitter-kit-ios/wiki/Change
 
 ### Twitter Kit Initialization
 
-If you had previously been calling
-`[Fabric with:@[[Twitter class]]]` or
-`Fabric.with([Twitter.self])` in your app delegate, you
-will need to call
-`TWTRTwitter.sharedInstance().start(consumerKey:consumerSecret:)`
-instead. You will pass along the `consumerKey` and
-`consumerSecret` for your Twitter app. See
-Installation &lt;./installation&gt; for more information.
+If you had previously been calling `[Fabric with:@[[Twitter class]]]` or `Fabric.with([Twitter.self])` in your app delegate, you will need to call:
+`TWTRTwitter.sharedInstance().start(consumerKey:consumerSecret:)` instead. 
+You will pass along the `consumerKey` and `consumerSecret` for your Twitter app. See [Installation](https://github.com/twitter/twitter-kit-ios/wiki/installation) for more information.
 
 ### Simplification of Log in methods
 
@@ -36,24 +31,16 @@ If you had been calling
 `-[Twitter logInWithViewController:methods:completion:]`
 methods directly, you can now use the simplified
 `-[Twitter logInWithCompletion:]` and
-`-[Twitter logInWithViewController:completion:]` methods
-instead. There is no longer any need to specify
-`TWTRLoginMethods` since all login calls now allow the user
-to add another user (`TWTRLoginMethodWebBasedForceLogin` is
-no longer required) and the login methods in Twitter Kit 3 all support
-showing Twitter permission requests (including email, if your app has
-enabled it).
+`-[Twitter logInWithViewController:completion:]` methods instead. 
+
+There is no longer any need to specify `TWTRLoginMethods` since all login calls now allow the user to add another user (`TWTRLoginMethodWebBasedForceLogin` is no longer required) and the login methods in Twitter Kit 3 all support showing Twitter permission requests (including email, if your app has enabled it).
 
 ### Search timeline result type
 
-The `TWTRSearchTimelineDataSource` has received a new
-`resultType` property to more closely match the standard
-[Twitter Search API](https://dev.twitter.com/rest/public/search). This
-replaces the existing `topTweetsOnly` Boolean property.
+The `TWTRSearchTimelineDataSource` has received a new `resultType` property to more closely match the standard
+[Twitter Search API](https://dev.twitter.com/rest/public/search). This replaces the existing `topTweetsOnly` Boolean property.
 
-The new options to match the standard REST API are
-`recent`, `popular`, or `mixed`,
-with the default value being `mixed`.
+The new options to match the standard REST API are `recent`, `popular`, or `mixed`, with the default value being `mixed`.
 
 ### Removal of Twitter App Card support
 
@@ -64,13 +51,13 @@ been creating app cards in your application, you can continue to use the
 image as an attachment to the Tweet, and add your App Store link to the
 Tweet text. Please see [Twitter App
 Cards](https://dev.twitter.com/cards/types/app) for more about app
-cards, and Composing Tweets &lt;./compose-tweets&gt; for more about the
+cards, and [Composing Tweets](https://github.com/twitter/twitter-kit-ios/wiki/Compose-Tweets) for more about the
 new composer.
 
 If you are still using `TWTRComposerViewController`, note
 that it is the responsibility of the developer to ensure that there is a
 valid logged-in session in Twitter Kit. You can see further details
-here: Composing Tweets &lt;basic-composer&gt; .
+here: [Composing Tweets](https://github.com/twitter/twitter-kit-ios/wiki/Compose-Tweets).
 
 ### Removal of Tweet detail view
 
