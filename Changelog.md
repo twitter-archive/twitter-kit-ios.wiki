@@ -1,15 +1,18 @@
 TwitterKit
 ----------
+### 3.4.2 October 30, 2018
+- Fixed security issues
+
 ### 3.4.0 July 13, 2018
 - Accept PRs with bug fixes
-- Include ShareExtention project into TwitterKit
+- Include ShareExtension project into TwitterKit
 
 ### 3.3.0 December 14, 2017
 - Open sourced on Github
 - Support for dynamic frameworks
 
 ### 3.2.2 November 28, 2017
--  Fixed various security issues
+- Fixed various security issues
 
 ### 3.2.1 October 18, 2017
 
